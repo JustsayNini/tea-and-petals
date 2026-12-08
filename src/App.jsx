@@ -4,6 +4,7 @@ import Garden from "./components/Garden";
 import Shop from "./components/Shop";
 import SeedShop from "./components/SeedShop";
 import './components/Components.css';
+import './responsive.css';
 import CoinsImage from './assets/items/coins.png';
 
 const STORAGE_KEY = 'teaGardenSaveData_v1';
