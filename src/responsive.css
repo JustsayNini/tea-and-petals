@@ -89,7 +89,7 @@
     top: 14px;
     width: 94%;
     padding: 8px 14px;
-    gap: 10px;
+    gap: 12px;
   }
 
   .coins {
@@ -103,11 +103,11 @@
   }
 
   .nav-buttons {
-    gap: 8px;
+    gap: 10px;
   }
 
   .nav-buttons button {
-    padding: 6px 11px;
+    padding: 6px 12px;
     font-size: 1.15rem;
   }
 
@@ -142,7 +142,7 @@
   .seedBar {
     bottom: 12px;
     padding: 8px 14px;
-    gap: 12px;
+    gap: 14px;
   }
 
   .seedSlot {
@@ -157,7 +157,7 @@
   }
 
   .teaCansRow {
-    gap: 10px;
+    gap: 12px;
   }
 
   .teaCanBtn {
@@ -176,201 +176,12 @@
   }
 }
 
-@media (max-width: 860px) {
-  .hud {
-    top: 10px;
-    width: 96%;
-    padding: 6px 10px;
-    gap: 8px;
-  }
-
-  .coins {
-    font-size: 1.35rem;
-    gap: 4px;
-  }
-
-  .coinImage {
-    width: 24px;
-    height: 24px;
-  }
-
-  .nav-buttons {
-    gap: 6px;
-  }
-
-  .nav-buttons button {
-    padding: 5px 8px;
-    font-size: 1rem;
-  }
-
-  .basketPopup {
-    top: 56px;
-    width: 240px;
-    padding: 12px;
-  }
-
-  .menuFrame {
-    width: 86vw;
-    max-width: 560px;
-    height: auto;
-    aspect-ratio: 16 / 9;
-    padding: 24px;
-    gap: 8px;
-  }
-
-  .menuTitle {
-    font-size: 2.8rem;
-  }
-
-  .menuSubtitle {
-    font-size: 1.45rem;
-  }
-
-  .startBtn {
-    font-size: 1.5rem;
-    padding: 6px 24px;
-  }
-
-  .resetSaveBtn {
-    font-size: 1.15rem;
-    padding: 7px 14px;
-  }
-
-  .gardenStage {
-    gap: 12px;
-    margin-top: -10px;
-  }
-
-  .farmerBox {
-    width: 145px;
-    height: 230px;
-  }
-
-  .farmerSprite {
-    height: 265px;
-  }
-
-  .gardenGrid {
-    grid-template-columns: repeat(3, 82px);
-    grid-template-rows: repeat(3, 82px);
-  }
-
-  .dirtPlot {
-    width: 82px;
-    height: 82px;
-  }
-
-  .cropSprite {
-    width: 60px;
-    height: 60px;
-  }
-
-  .seedBar {
-    bottom: 10px;
-    width: 96vw;
-    max-width: 680px;
-    padding: 6px 10px;
-    gap: 10px;
-    justify-content: center;
-  }
-
-  .seedGroupSlots {
-    gap: 5px;
-  }
-
-  .seedSlot {
-    width: 60px;
-    padding: 4px 2px;
-    font-size: 0.9rem;
-  }
-
-  .seedIcon {
-    width: 24px;
-    height: 24px;
-  }
-
-  .seedDivider {
-    height: 56px;
-  }
-
-  .customerSpriteBox {
-    width: 220px;
-    height: 250px;
-  }
-
-  .customerSprite {
-    height: 250px;
-  }
-
-  .orderBubble {
-    max-width: 190px;
-    font-size: 1.2rem;
-    padding: 8px 12px;
-  }
-
-  .servedCupSpot {
-    width: 110px;
-    height: 110px;
-    margin-left: -32px;
-    margin-bottom: 8px;
-  }
-
-  .servedCupSpot .bouquetSprite {
-    width: 86px;
-    height: 86px;
-  }
-
-  .servedCupSpot .mugSprite {
-    width: 72px;
-    height: 72px;
-  }
-
-  .shopDesk {
-    height: 165px;
-    padding: 10px 12px;
-    gap: 8px;
-  }
-
-  .deskSwitchBtn {
-    padding: 8px 10px;
-    font-size: 1.05rem;
-  }
-
-  .teaCansRow {
-    gap: 6px;
-  }
-
-  .teaCanBtn {
-    width: 80px;
-    height: 122px;
-  }
-
-  .teaCanSprite {
-    width: 68px;
-    height: 82px;
-  }
-
-  .canLabel {
-    font-size: 0.92rem;
-  }
-
-  .prepStation {
-    width: 155px;
-    height: 122px;
-    padding: 6px;
-  }
-
-  .prepHint {
-    font-size: 1.05rem;
-  }
-}
-
 @media (max-aspect-ratio: 1/1) and (max-width: 768px) {
   html,
   body,
   #root {
     width: 100vw;
-    height: 100vh;
+    height: 100dvh;
     overflow: hidden;
     background-color: #467834;
   }
@@ -379,7 +190,7 @@
     position: fixed;
     top: 0;
     left: 100vw;
-    width: 100vh;
+    width: 100dvh;
     height: 100vw;
     transform: rotate(90deg);
     transform-origin: top left;
@@ -395,47 +206,104 @@
 
   .hud {
     top: 8px;
-    width: 95%;
-    padding: 5px 10px;
-    gap: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 96%;
+    max-width: none;
+    padding: 6px 10px;
+    gap: 10px;
+    box-shadow:
+      0 3px 0 #a54d2a,
+      0 -3px 0 #a54d2a,
+      3px 0 0 #a54d2a,
+      -3px 0 0 #a54d2a,
+      0 5px 0 0 #401d0f;
   }
 
   .coins {
-    font-size: 1.25rem;
+    font-size: 1.05rem;
+    gap: 4px;
+    flex-shrink: 0;
   }
 
   .coinImage {
-    width: 22px;
-    height: 22px;
+    width: 18px;
+    height: 18px;
   }
 
   .nav-buttons {
-    gap: 6px;
+    gap: 8px;
+    flex-wrap: nowrap;
   }
 
   .nav-buttons button {
-    padding: 4px 8px;
-    font-size: 0.95rem;
+    padding: 4px 7px;
+    font-size: 0.76rem;
+    line-height: 1.1;
+    box-shadow:
+      0 2px 0 #a54d2a,
+      0 -2px 0 #a54d2a,
+      2px 0 0 #a54d2a,
+      -2px 0 0 #a54d2a,
+      0 3px 0 0 #401d0f;
+  }
+
+  .basketPopup {
+    top: 42px;
+    right: 0;
+    left: auto;
+    transform: none;
+    width: 195px;
+    padding: 8px 10px;
+  }
+
+  .basketHeader {
+    font-size: 1rem;
+    margin-bottom: 4px;
+  }
+
+  .basketGrid {
+    font-size: 0.88rem;
+    gap: 3px;
   }
 
   .menuFrame {
-    width: 72%;
-    max-width: 460px;
-    padding: 18px;
+    width: 74%;
+    max-width: 420px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    padding: 14px;
+    gap: 6px;
   }
 
   .menuTitle {
-    font-size: 2.3rem;
+    font-size: 2rem;
+    letter-spacing: 1px;
   }
 
   .menuSubtitle {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
+  }
+
+  .menuActions {
+    gap: 12px;
+    margin-top: 6px;
+  }
+
+  .startBtn {
+    font-size: 1.15rem;
+    padding: 5px 16px;
+  }
+
+  .resetSaveBtn {
+    font-size: 0.9rem;
+    padding: 5px 10px;
   }
 
   .gardenStage {
     flex-direction: row;
-    gap: 12px;
-    margin-top: -16px;
+    gap: 10px;
+    margin-top: -12px;
   }
 
   .gardenStage.farmerOnRight {
@@ -443,96 +311,274 @@
   }
 
   .farmerBox {
-    width: 115px;
-    height: 175px;
+    width: 86px;
+    height: 132px;
   }
 
   .farmerSprite {
-    height: 205px;
+    height: 152px;
   }
 
   .gardenGrid {
-    grid-template-columns: repeat(3, 62px);
-    grid-template-rows: repeat(3, 62px);
+    grid-template-columns: repeat(3, 50px);
+    grid-template-rows: repeat(3, 50px);
   }
 
   .dirtPlot {
-    width: 62px;
-    height: 62px;
+    width: 50px;
+    height: 50px;
   }
 
   .cropSprite {
-    width: 46px;
-    height: 46px;
+    width: 36px;
+    height: 36px;
   }
 
   .seedBar {
     bottom: 6px;
-    width: 95%;
-    padding: 4px 8px;
-    gap: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 96%;
+    max-width: none;
+    padding: 5px 10px;
+    gap: 10px;
+    justify-content: center;
+    box-shadow:
+      0 3px 0 #a54d2a,
+      0 -3px 0 #a54d2a,
+      3px 0 0 #a54d2a,
+      -3px 0 0 #a54d2a,
+      0 5px 0 0 #401d0f;
+  }
+
+  .seedGroup {
+    gap: 2px;
   }
 
   .seedGroupLabel {
-    font-size: 0.85rem;
+    font-size: 0.72rem;
+    line-height: 1;
   }
 
-  .seedSlot {
-    width: 52px;
-    padding: 3px 2px;
-    font-size: 0.8rem;
-  }
-
-  .seedIcon {
-    width: 20px;
-    height: 20px;
-  }
-
-  .seedDivider {
-    height: 48px;
-  }
-
-  .shopCustomerZone {
-    padding-top: 44px;
-  }
-
-  .customerSpriteBox {
-    width: 155px;
-    height: 165px;
-  }
-
-  .customerSprite {
-    height: 165px;
-  }
-
-  .orderBubble {
-    max-width: 175px;
-    font-size: 1.05rem;
-    padding: 6px 10px;
-  }
-
-  .shopDesk {
-    height: 120px;
-    padding: 6px 10px;
+  .seedGroupSlots {
     gap: 6px;
   }
 
+  .seedSlot {
+    width: 41px;
+    padding: 3px 2px;
+    gap: 2px;
+    font-size: 0.66rem;
+    line-height: 1;
+    box-shadow:
+      0 2px 0 #a54d2a,
+      0 -2px 0 #a54d2a,
+      2px 0 0 #a54d2a,
+      -2px 0 0 #a54d2a;
+  }
+
+  .seedIcon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .seedCountBadge {
+    font-size: 0.65rem;
+    padding: 0 3px;
+    top: -4px;
+    right: -3px;
+  }
+
+  .seedDivider {
+    height: 40px;
+    width: 2px;
+  }
+
+  .shopNotice {
+    top: 42px;
+    font-size: 0.85rem;
+    padding: 2px 8px;
+  }
+
+  .shopCustomerZone {
+    padding-top: 36px;
+  }
+
+  .customerWrapper {
+    flex-direction: row-reverse;
+    gap: 10px;
+  }
+
+  .orderBubble {
+    max-width: 155px;
+    font-size: 0.92rem;
+    padding: 4px 8px;
+  }
+
+  .bubbleCoinIcon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .customerSpriteBox {
+    width: 125px;
+    height: 135px;
+  }
+
+  .customerSprite {
+    height: 135px;
+  }
+
+  .servedCupSpot {
+    width: 68px;
+    height: 68px;
+    margin-left: -18px;
+    margin-bottom: 4px;
+    border-width: 2px;
+  }
+
+  .servedCupSpot .bouquetSprite {
+    width: 54px;
+    height: 54px;
+  }
+
+  .servedCupSpot .mugSprite {
+    width: 44px;
+    height: 44px;
+  }
+
+  .shopDesk {
+    height: 94px;
+    padding: 5px 10px;
+    gap: 8px;
+    flex-wrap: nowrap;
+  }
+
+  .deskSwitchBtn {
+    padding: 5px 7px;
+    font-size: 0.82rem;
+    gap: 2px;
+  }
+
+  .deskSwitchBtn small {
+    font-size: 0.65rem;
+  }
+
+  .teaCansRow {
+    gap: 7px;
+  }
+
   .teaCanBtn {
-    width: 66px;
-    height: 98px;
+    width: 50px;
+    height: 78px;
+    padding: 1px;
   }
 
   .teaCanSprite {
-    width: 56px;
-    height: 68px;
+    width: 44px;
+    height: 52px;
+  }
+
+  .canStockBadge {
+    font-size: 0.7rem;
+    padding: 0 3px;
+    top: 0;
+    right: 1px;
   }
 
   .canLabel {
-    font-size: 0.82rem;
+    font-size: 0.7rem;
+    margin-top: 2px;
+    line-height: 1;
   }
 
   .prepStation {
-    width: 135px;
-    height: 98px;
+    width: 108px;
+    height: 78px;
+    padding: 4px;
+  }
+
+  .prepHint {
+    font-size: 0.8rem;
+    line-height: 1.05;
+  }
+
+  .brewingBox,
+  .readyMugBox {
+    gap: 3px;
+    font-size: 0.78rem;
+  }
+
+  .steamDots {
+    font-size: 0.85rem;
+  }
+
+  .mugSprite,
+  .bouquetSprite {
+    width: 32px;
+    height: 32px;
+  }
+
+  .readyActions {
+    gap: 7px;
+    margin-top: 2px;
+  }
+
+  .serveTickBtn,
+  .discardCrossBtn {
+    padding: 2px 9px;
+    font-size: 0.9rem;
+  }
+
+  .seedShopModal {
+    width: 340px;
+    max-width: 90%;
+    max-height: 88%;
+    overflow-y: auto;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  .seedShopHeader h2 {
+    font-size: 1.25rem;
+  }
+
+  .seedShopCloseBtn {
+    padding: 2px 8px;
+    font-size: 1rem;
+  }
+
+  .seedShopTabs {
+    gap: 8px;
+  }
+
+  .seedTabBtn {
+    padding: 4px 6px;
+    font-size: 0.95rem;
+  }
+
+  .seedShopList {
+    gap: 6px;
+  }
+
+  .seedShopRow {
+    padding: 5px 8px;
+  }
+
+  .seedShopItemIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .seedShopItemName {
+    font-size: 0.95rem;
+  }
+
+  .seedShopSubtext {
+    font-size: 0.75rem;
+  }
+
+  .seedShopPrice {
+    font-size: 1.05rem;
   }
 }
